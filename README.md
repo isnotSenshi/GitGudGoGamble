@@ -1,6 +1,19 @@
 # GitGudGoGambling
 
+🃏♠️🃏♥️🃏♦️🃏♣️🃏
+
 Desktop assistant for Hi-Lo card counting on Infinite Blackjack (Evolution Gaming). Tracks the running count in real time, calculates the true count, and recommends bet sizes using a Kelly Criterion-based system.
+
+## Download
+
+> Requires **Node.js** installed on your machine for the simulation engine.
+
+| File | Description |
+|---|---|
+| [gitgudgogambling-Setup.exe](https://github.com/isnotSenshi/GitGudGoGamble/releases/latest/download/gitgudgogambling-Setup.exe) | Windows installer (NSIS) — choose install directory |
+| [gitgudgogambling-portable.exe](https://github.com/isnotSenshi/GitGudGoGamble/releases/latest/download/gitgudgogambling-portable.exe) | Portable — no install needed, run directly |
+
+Or browse all releases: [github.com/isnotSenshi/GitGudGoGamble/releases](https://github.com/isnotSenshi/GitGudGoGamble/releases)
 
 ---
 
@@ -180,7 +193,6 @@ Conclusion: the system converges positively at ~10k shoes. Short runs have high 
 **Simplifications (marginal EV impact ~0.05%):**
 - Only one split allowed — no re-split, no double after split
 - Ace splits: one extra card dealt, then stand
-# GitGudGoGamble
 
 ---
 
