@@ -1,0 +1,61 @@
+{
+  "name": "gitgudgogambling",
+  "version": "1.0.0",
+  "description": "Hi-Lo card counter for Infinite Blackjack",
+  "main": "dist/main.js",
+  "author": "sh1shn",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "start": "npm run build && electron .",
+    "typecheck": "tsc --noEmit",
+    "package": "node scripts/package.mjs"
+  },
+  "keywords": [],
+  "build": {
+    "appId": "com.sh1shn.gitgudgogambling",
+    "productName": "GitGudGoGambling",
+    "asar": false,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "scripts/simulate_shoe.js",
+      "scripts/simulate_live.js",
+      "!**/.env"
+    ],
+    "win": {
+      "target": [
+        { "target": "nsis",     "arch": ["x64"] },
+        { "target": "portable", "arch": ["x64"] }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "GitGudGoGambling",
+      "artifactName": "gitgudgogambling-Setup.exe"
+    },
+    "portable": {
+      "artifactName": "gitgudgogambling-portable.exe"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.2.16",
+    "@types/react-dom": "^19.2.3",
+    "electron": "^36.0.0",
+    "electron-builder": "^26.8.1",
+    "electron-reload": "^2.0.0-alpha.1",
+    "esbuild": "^0.28.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  }
+}

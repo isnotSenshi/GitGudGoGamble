@@ -181,3 +181,7 @@ Conclusion: the system converges positively at ~10k shoes. Short runs have high 
 - Only one split allowed — no re-split, no double after split
 - Ace splits: one extra card dealt, then stand
 # GitGudGoGamble
+
+---
+
+Made with love ❤️ by sh1shn

@@ -1,0 +1,53 @@
+.card-history-wrap {
+  padding: 10px 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.card-history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-history-title {
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.card-history-legend {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.legend-item        { font-size: 9px; }
+.legend-item.plus   { color: var(--card-plus-text); }
+.legend-item.minus  { color: var(--card-minus-text); }
+.legend-item.zero   { color: var(--card-zero-text); }
+.legend-sep         { font-size: 9px; color: var(--text-muted); }
+
+.card-history-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.card-chip {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.card-chip.plus  { background: var(--card-plus-bg);  color: var(--card-plus-text); }
+.card-chip.minus { background: var(--card-minus-bg); color: var(--card-minus-text); }
+.card-chip.zero  { background: var(--card-zero-bg);  color: var(--card-zero-text); }

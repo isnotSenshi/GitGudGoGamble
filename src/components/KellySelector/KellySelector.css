@@ -1,0 +1,66 @@
+.kelly-selector {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  margin: 0 10px 10px;
+  padding: 10px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.kelly-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.kelly-options {
+  display: flex;
+  gap: 6px;
+}
+
+.kelly-btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  background: var(--bg-panel-alt);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 8px 10px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.kelly-btn:hover:not(.active) {
+  background: var(--border-subtle);
+  border-color: var(--border);
+}
+
+.kelly-btn.active {
+  background: var(--green-primary);
+  border-color: var(--green-primary);
+}
+
+.kelly-mult {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.5px;
+}
+
+.kelly-btn.active .kelly-mult,
+.kelly-btn.active .kelly-name {
+  color: #000;
+}
+
+.kelly-name {
+  font-size: 10px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}

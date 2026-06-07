@@ -1,0 +1,108 @@
+.shoe-status {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  margin: 10px;
+  padding: 10px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.shoe-section-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.shoe-played-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.shoe-played-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.shoe-played-value {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.shoe-bar-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.shoe-bar-track {
+  position: relative;
+  height: 8px;
+  background: var(--bg-panel-alt);
+  border-radius: 4px;
+  overflow: visible;
+}
+
+.shoe-bar-fill {
+  height: 100%;
+  background: var(--green-primary);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.shoe-bar-fill.warn { background: var(--red-primary); }
+
+.shoe-cut-marker {
+  position: absolute;
+  top: -4px;
+  width: 2px;
+  height: 16px;
+  background: var(--text-muted);
+  transform: translateX(-50%);
+}
+
+.shoe-bar-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.shoe-stats-row {
+  display: flex;
+  gap: 10px;
+}
+
+.shoe-stats-row .shoe-stat {
+  flex: 1;
+}
+
+.shoe-stat {
+  background: var(--bg-panel-alt);
+  border-radius: 5px;
+  padding: 8px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.shoe-stat-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.shoe-stat-value {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.5px;
+}
+
+.shoe-stat-value.warn { color: var(--red-primary); }

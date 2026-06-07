@@ -1,0 +1,59 @@
+:root {
+  /* Backgrounds */
+  --bg-app:          #12121288;
+  --bg-panel:        #12121288;
+  --bg-panel-alt:    #121212;
+  --bg-header:       #12121288;
+
+  /* Borders */
+  --border:          #1e2d1e;
+  --border-subtle:   #182018;
+
+  /* Green */
+  --green-primary:   #4ade80;
+  --green-bright:    #4ade80;
+  --green-dim:       #166534;
+  --green-live:      #22c55e;
+  --red-inactive: #9b2121;
+
+  /* Recommendation */
+  --rec-bg:          #14532d;
+  --rec-bg-idle:     #161e16;
+  --rec-text:        #ffffff;
+  --rec-amount:      #4ade80;
+
+  /* Blue */
+  --blue-primary:    #60a5fa;
+
+  /* Yellow */
+  --yellow-primary:  #facc15;
+
+  /* Fuchsia */
+  --fuchsia-primary: #e879f9;
+
+  /* Red */
+  --red-primary:     #f87171;
+  --red-dim:         #7f1d1d;
+
+  /* Neutral */
+  --neutral-card:    #1f2937;
+
+  /* Text */
+  --text-primary:    #ffffff;
+  --text-secondary:  #6b7f6b;
+  --text-muted:      #503d3d;
+
+  /* Bet table */
+  --bet-idle-bg:     #131a13;
+  --bet-idle-text:   #6b7f6b;
+  --bet-active-bg:   #14532d;
+  --bet-active-text: #4ade80;
+
+  /* Card history */
+  --card-plus-bg:    #14532d;
+  --card-plus-text:  #4ade80;
+  --card-zero-bg:    #1a2318;
+  --card-zero-text:  #6b7f6b;
+  --card-minus-bg:   #7f1d1d;
+  --card-minus-text: #fca5a5;
+}

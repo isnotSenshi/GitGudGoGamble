@@ -1,0 +1,82 @@
+.recommendation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 8px 10px 0;
+  padding: 14px 18px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+}
+
+.recommendation.bet {
+  background: var(--rec-bg);
+  border-color: #166534;
+}
+
+.recommendation.observe {
+  background: var(--rec-bg-idle);
+  border-color: var(--border);
+}
+
+.rec-left {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rec-label {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  color: var(--green-live);
+  text-transform: uppercase;
+}
+
+.recommendation.observe .rec-label {
+  color: var(--text-muted);
+}
+
+.rec-action {
+  font-size: 38px;
+  font-weight: 800;
+  color: var(--rec-text);
+  line-height: 1;
+  letter-spacing: -1.5px;
+}
+
+.rec-detail {
+  font-size: 11px;
+  color: var(--green-primary);
+  margin-top: 3px;
+}
+
+.recommendation.observe .rec-detail {
+  color: var(--text-secondary);
+}
+
+.rec-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+}
+
+.rec-amount-label {
+  font-size: 9px;
+  color: var(--text-secondary);
+  letter-spacing: 0.3px;
+}
+
+.rec-amount {
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--rec-amount);
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.rec-currency {
+  font-size: 10px;
+  color: var(--text-secondary);
+  align-self: flex-end;
+}

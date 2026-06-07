@@ -1,0 +1,58 @@
+.bet-table-wrap {
+  padding: 10px 10px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.bet-table-title {
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.bet-table {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+}
+
+.bet-tier {
+  background: var(--bet-idle-bg);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 9px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.bet-tier.active {
+  background: var(--bet-active-bg);
+  border-color: #166534;
+}
+
+.tier-label {
+  font-size: 9px;
+  font-weight: 500;
+  color: var(--bet-idle-text);
+  letter-spacing: 0.3px;
+}
+
+.bet-tier.active .tier-label {
+  color: var(--bet-active-text);
+}
+
+.tier-amount {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.bet-tier.active .tier-amount {
+  color: var(--bet-active-text);
+  font-size: 13px;
+}
