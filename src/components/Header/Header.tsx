@@ -9,8 +9,6 @@ interface HeaderProps {
   onSwitchShoe: (key: string) => void
   onDeleteShoe: (key: string) => void
   onResetShoes: () => void
-  onSimulate: () => void
-  simulating: boolean
   autoSimulating: boolean
   onToggleAuto: () => void
   simulatingLive: boolean
@@ -26,7 +24,7 @@ interface HeaderProps {
 
 const SAFETY_OPTIONS = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
 
-export default function Header({ shoeNumber, isActive, shoes, onSwitchShoe, onDeleteShoe, onResetShoes, onSimulate, simulating, autoSimulating, onToggleAuto, simulatingLive, livePaused, onSimulateLive, onPauseLive, onResumeLive, safetyEnabled, safetyTarget, onToggleSafety, onSafetyTargetChange }: HeaderProps) {
+export default function Header({ shoeNumber, isActive, shoes, onSwitchShoe, onDeleteShoe, onResetShoes, autoSimulating, onToggleAuto, simulatingLive, livePaused, onSimulateLive, onPauseLive, onResumeLive, safetyEnabled, safetyTarget, onToggleSafety, onSafetyTargetChange }: HeaderProps) {
   const [open, setOpen] = useState(false)
   const [safetyOpen, setSafetyOpen] = useState(false)
   const dropdownRef = useRef<HTMLDivElement>(null)
@@ -130,22 +128,16 @@ export default function Header({ shoeNumber, isActive, shoes, onSwitchShoe, onDe
         <button
           className={`auto-sim-btn ${autoSimulating ? 'on' : ''}`}
           onClick={onToggleAuto}
+          disabled={simulatingLive}
         >
           {autoSimulating ? '⏹ Auto' : '▶ Auto'}
         </button>
         <button
           className="simulate-btn live-btn"
           onClick={simulatingLive ? (livePaused ? onResumeLive : onPauseLive) : onSimulateLive}
-          disabled={!simulatingLive && (simulating || autoSimulating)}
+          disabled={!simulatingLive && autoSimulating}
         >
           {simulatingLive ? (livePaused ? '▶ Live' : '⏸ Live') : '◉ Live'}
-        </button>
-        <button
-          className="simulate-btn"
-          onClick={onSimulate}
-          disabled={simulating || autoSimulating || simulatingLive}
-        >
-          {simulating && !autoSimulating ? 'Simulating...' : 'Simulate'}
         </button>
       </div>
     </header>

@@ -6,6 +6,9 @@ Desktop assistant for Hi-Lo card counting on Infinite Blackjack (Evolution Gamin
 
 ## Download
 
+![GitHub Downloads](https://img.shields.io/github/downloads/isnotSenshi/GitGudGoGamble/total?style=flat&label=downloads&color=4ade80)
+![GitHub release](https://img.shields.io/github/v/release/isnotSenshi/GitGudGoGamble?style=flat&label=version&color=818cf8)
+
 > Requires **Node.js** installed on your machine for the simulation engine.
 
 | File | Description |

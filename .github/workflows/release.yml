@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write
 
 jobs:
   build-windows:
@@ -26,6 +27,19 @@ jobs:
 
       - name: Build & package
         run: node scripts/package.mjs
+
+      - name: Sign with SignPath Foundation
+        uses: signpath/github-action-submit-signing-request@v1
+        with:
+          api-token: '${{ secrets.SIGNPATH_API_TOKEN }}'
+          organization-id: '${{ secrets.SIGNPATH_ORG_ID }}'
+          project-slug: 'gitgudgogambling'
+          signing-policy-slug: 'release-signing'
+          artifact-configuration-slug: 'exe'
+          github-artifact-id: 'unsigned-build'
+          wait-for-completion: true
+          output-artifact-directory: 'release'
+        continue-on-error: true
 
       - name: Upload release artifacts
         uses: softprops/action-gh-release@v2

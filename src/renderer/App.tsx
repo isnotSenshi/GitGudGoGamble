@@ -16,7 +16,7 @@ import './App.css'
 export default function App() {
   const [state, setState] = useState<App_State | null>(null)
   const [shoes, setShoes] = useState<ShoeList | null>(null)
-  const [simulating, setSimulating] = useState(false)
+
   const [simulatingLive, setSimulatingLive] = useState(false)
   const [livePaused, setLivePaused] = useState(false)
   const [autoSimulating, setAutoSimulating] = useState(false)
@@ -68,9 +68,8 @@ export default function App() {
 
   const runSimLoop = useCallback(() => {
     if (!autoRef.current) return
-    setSimulating(true)
     window.api.invoke('simulate-shoe').then(() => {
-      if (!autoRef.current) { setSimulating(false); return }
+      if (!autoRef.current) return
 
       if (safetyEnabledRef.current && safetyBaselineRef.current !== null) {
         window.api.invoke('get-state').then((s) => {
@@ -79,7 +78,6 @@ export default function App() {
           if (bankroll >= target) {
             autoRef.current = false
             setAutoSimulating(false)
-            setSimulating(false)
           } else {
             runSimLoop()
           }
@@ -87,12 +85,7 @@ export default function App() {
       } else {
         runSimLoop()
       }
-    }).catch(() => setSimulating(false))
-  }, [])
-
-  const handleSimulate = useCallback(() => {
-    setSimulating(true)
-    window.api.invoke('simulate-shoe').finally(() => setSimulating(false))
+    })
   }, [])
 
   const handleSimulateLive = useCallback(() => {
@@ -165,8 +158,6 @@ export default function App() {
         onSwitchShoe={handleSwitchShoe}
         onDeleteShoe={handleDeleteShoe}
         onResetShoes={handleResetShoes}
-        onSimulate={handleSimulate}
-        simulating={simulating}
         autoSimulating={autoSimulating}
         onToggleAuto={handleToggleAuto}
         simulatingLive={simulatingLive}
