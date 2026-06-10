@@ -2,7 +2,7 @@
 
 🃏♠️🃏♥️🃏♦️🃏♣️🃏
 
-Desktop assistant for Hi-Lo card counting on Infinite Blackjack (Evolution Gaming). Tracks the running count in real time, calculates the true count, and recommends bet sizes using a Kelly Criterion-based system.
+Desktop simulator for Hi-Lo card counting on Infinite Blackjack (Evolution Gaming). Tracks the running count in real time, calculates the true count, and recommends bet sizes using a Kelly Criterion-based system.
 
 ## Download
 
